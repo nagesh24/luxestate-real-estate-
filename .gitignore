@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Local environment files
+.env
+.env.local
+
+# Python scripts (internal tools)
+*.py
+
+# Git
+.git/
